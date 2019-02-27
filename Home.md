@@ -1,1 +1,1 @@
-Welcome to the OtakuFilter wiki!
+* [Support List](https://github.com/partment/OtakuFilter/wiki/Support-List)

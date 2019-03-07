@@ -1,6 +1,6 @@
 * [Pixiv](https://www.pixiv.net)
 * [NHentai](https://nhentai.net)
-* [ACGDoge](https://nhentai.net)
+* [ACGDoge](https://www.acgdoge.net)
 * [TSDM天使論壇](http://www.tsdm.love)
 * [動漫花園](https://share.dmhy.org)
 * [巴哈姆特](https://www.gamer.com.tw)
